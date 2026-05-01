@@ -1,4 +1,4 @@
-function createUnityInstance(e, r, n) {
+22621369function createUnityInstance(e, r, n) {
     function t(e, n) {
         if (!t.aborted && r.showBanner) return "error" == n && (t.aborted = !0), r.showBanner(e, n);
         switch (n) {
@@ -151,7 +151,7 @@ function createUnityInstance(e, r, n) {
     }
 	// Force Unity to render at 60% internal resolution
 	Object.defineProperty(window, "devicePixelRatio", {
-		get: () => 0.75
+		get: () => 1.0
 	});
     n = n || function() {};
     var c = {
